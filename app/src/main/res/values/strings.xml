@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Controle Estacionamento</string>
+    <string name="entrada">Registrar Entrada</string>
+    <string name="saida">Registrar Saída</string>
+</resources>
